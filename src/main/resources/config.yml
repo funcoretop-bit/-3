@@ -1,0 +1,361 @@
+# Всё можно менять, потом /bryl reload
+talisman-saves-from-death: true  # талисман спасает от смерти как обычный тотем
+spawn-protect-radius: 50        # вокруг спавна спец. предметы не работают
+disabled-worlds: []
+
+scoreboard:
+  enabled: true
+  title: "БРЮЛИК АНАРХИЯ"
+  lines:
+    - "&8&m                      "
+    - "&#ff6b6b▍ &fИгрок: &#ffd56b%player%"
+    - "&#ff6b6b▍ &fБрюлики: &b%balance% ◆"
+    - " "
+    - "&#ff6b6b▍ &fУбийства: &a%kills%"
+    - "&#ff6b6b▍ &fСмерти: &c%deaths%"
+    - "&#ff6b6b▍ &fНаиграно: &e%time%"
+    - "  "
+    - "&#ff6b6b▍ &fОнлайн: &a%online%"
+    - "&#ff6b6b▍ &fПинг: &a%ping% мс"
+    - "&8&m                      "
+    - "&#ffd56b  Магазин: /shop"
+tab:
+  enabled: true
+  name: "&#ff6b6b◆ &f%player%"
+  header:
+    - " "
+    - "&#ff2d2d&lБРЮЛИК &#ffd56b&lАНАРХИЯ"
+    - "&7Добро пожаловать, &f%player%&7!"
+    - " "
+  footer:
+    - " "
+    - "&fОнлайн: &a%online%&7/&a%max%  &8|  &fПинг: &a%ping% мс"
+    - "&fТвои брюлики: &b%balance% ◆"
+    - "&#ffd56bДонат-шоп: /shop"
+    - " "
+
+sets:
+  god:
+    pieces: [god_helmet, god_chest, god_legs, god_boots]
+    passive: ["REGENERATION:1", "FIRE_RESISTANCE:1"]
+  demon:
+    pieces: [demon_helmet, demon_chest, demon_legs, demon_boots]
+    passive: ["INCREASE_DAMAGE:1", "FIRE_RESISTANCE:1"]
+
+items:
+  god_helmet:
+    category: "armor"
+    slot: 10
+    price: 150
+    material: "NETHERITE_HELMET"
+    model: 1001
+    name: "&#ffd700&lШлем Бога"
+    lore: ["&7Сет Бога", "&7Полный сет: регенерация и огнестойкость", "&a+1 сердце"]
+    enchants: {"protection": 5, "unbreaking": 5, "mending": 1, "respiration": 3, "aqua_affinity": 1}
+    attributes: {"armor": 3, "toughness": 3, "knockback": 0.1, "health": 2}
+  god_chest:
+    category: "armor"
+    slot: 11
+    price: 240
+    material: "NETHERITE_CHESTPLATE"
+    model: 1001
+    name: "&#ffd700&lНагрудник Бога"
+    lore: ["&7Сет Бога", "&7Полный сет: регенерация и огнестойкость", "&a+1 сердце"]
+    enchants: {"protection": 5, "unbreaking": 5, "mending": 1}
+    attributes: {"armor": 8, "toughness": 3, "knockback": 0.1, "health": 2}
+  god_legs:
+    category: "armor"
+    slot: 12
+    price: 210
+    material: "NETHERITE_LEGGINGS"
+    model: 1001
+    name: "&#ffd700&lПоножи Бога"
+    lore: ["&7Сет Бога", "&7Полный сет: регенерация и огнестойкость", "&a+1 сердце"]
+    enchants: {"protection": 5, "unbreaking": 5, "mending": 1}
+    attributes: {"armor": 6, "toughness": 3, "knockback": 0.1, "health": 2}
+  god_boots:
+    category: "armor"
+    slot: 13
+    price: 140
+    material: "NETHERITE_BOOTS"
+    model: 1001
+    name: "&#ffd700&lБотинки Бога"
+    lore: ["&7Сет Бога", "&7Полный сет: регенерация и огнестойкость", "&a+1 сердце"]
+    enchants: {"protection": 5, "unbreaking": 5, "mending": 1, "feather_falling": 4, "depth_strider": 3, "soul_speed": 3}
+    attributes: {"armor": 3, "toughness": 3, "knockback": 0.1, "health": 2}
+  god_set:
+    category: "armor"
+    slot: 15
+    price: 650
+    material: "NETHERITE_CHESTPLATE"
+    model: 1001
+    name: "&#ffd700&l★ Весь сет Бога"
+    lore: ["&7Шлем, нагрудник, поножи, ботинки", "&aДешевле, чем по отдельности"]
+    contains: ["god_helmet", "god_chest", "god_legs", "god_boots"]
+  demon_helmet:
+    category: "armor"
+    slot: 28
+    price: 130
+    material: "NETHERITE_HELMET"
+    model: 1002
+    name: "&#ff2a2a&lШлем Демона"
+    lore: ["&7Сет Демона", "&7Полный сет: сила и огнестойкость", "&c+0.5 к урону"]
+    enchants: {"protection": 4, "fire_protection": 4, "thorns": 3, "unbreaking": 4, "respiration": 3}
+    attributes: {"armor": 3, "toughness": 3, "knockback": 0.1, "damage": 0.5}
+  demon_chest:
+    category: "armor"
+    slot: 29
+    price: 220
+    material: "NETHERITE_CHESTPLATE"
+    model: 1002
+    name: "&#ff2a2a&lНагрудник Демона"
+    lore: ["&7Сет Демона", "&7Полный сет: сила и огнестойкость", "&c+0.5 к урону"]
+    enchants: {"protection": 4, "fire_protection": 4, "thorns": 3, "unbreaking": 4, "blast_protection": 4}
+    attributes: {"armor": 8, "toughness": 3, "knockback": 0.1, "damage": 0.5}
+  demon_legs:
+    category: "armor"
+    slot: 30
+    price: 190
+    material: "NETHERITE_LEGGINGS"
+    model: 1002
+    name: "&#ff2a2a&lПоножи Демона"
+    lore: ["&7Сет Демона", "&7Полный сет: сила и огнестойкость", "&c+0.5 к урону"]
+    enchants: {"protection": 4, "fire_protection": 4, "thorns": 3, "unbreaking": 4, "projectile_protection": 4}
+    attributes: {"armor": 6, "toughness": 3, "knockback": 0.1, "damage": 0.5}
+  demon_boots:
+    category: "armor"
+    slot: 31
+    price: 120
+    material: "NETHERITE_BOOTS"
+    model: 1002
+    name: "&#ff2a2a&lБотинки Демона"
+    lore: ["&7Сет Демона", "&7Полный сет: сила и огнестойкость", "&c+0.5 к урону"]
+    enchants: {"protection": 4, "fire_protection": 4, "thorns": 3, "unbreaking": 4, "feather_falling": 4}
+    attributes: {"armor": 3, "toughness": 3, "knockback": 0.1, "damage": 0.5}
+  demon_set:
+    category: "armor"
+    slot: 33
+    price: 580
+    material: "NETHERITE_CHESTPLATE"
+    model: 1002
+    name: "&#ff2a2a&l★ Весь сет Демона"
+    lore: ["&7Шлем, нагрудник, поножи, ботинки", "&aДешевле, чем по отдельности"]
+    contains: ["demon_helmet", "demon_chest", "demon_legs", "demon_boots"]
+  tal_snowman:
+    category: "talismans"
+    slot: 20
+    price: 170
+    material: "TOTEM_OF_UNDYING"
+    model: 1001
+    name: "&#cfefff&lТалисман Снеговика"
+    lore: ["&7&oХолодная стойкость", "", "&7Во второй руке:", "&a+4 здоровья", "&a+2 к броне"]
+    attributes: {"health": 4, "armor": 2}
+  tal_snegur:
+    category: "talismans"
+    slot: 21
+    price: 190
+    material: "TOTEM_OF_UNDYING"
+    model: 1002
+    name: "&#8fd8ff&lТалисман Снегурочки"
+    lore: ["&7&oЛёгкость метели", "", "&7Во второй руке:", "&a+15% скорости", "&a+2 здоровья", "&a+10% скорости атаки"]
+    attributes: {"speed": 0.15, "health": 2, "attack_speed": 0.1}
+  tal_moroz:
+    category: "talismans"
+    slot: 22
+    price: 260
+    material: "TOTEM_OF_UNDYING"
+    model: 1003
+    name: "&#ff5555&lТалисман Деда Мороза"
+    lore: ["&7&oНовогодняя мощь", "", "&7Во второй руке:", "&a+3 к урону", "&a+2 к броне", "&a+4 здоровья"]
+    attributes: {"damage": 3, "armor": 2, "health": 4}
+  tal_demon:
+    category: "talismans"
+    slot: 23
+    price: 330
+    material: "TOTEM_OF_UNDYING"
+    model: 1004
+    name: "&#b00020&lТалисман Демона"
+    lore: ["&7&oСила ценой здоровья", "", "&7Во второй руке:", "&a+7 к урону", "&c−4 здоровья", "&a+10% скорости"]
+    attributes: {"damage": 7, "health": -4, "speed": 0.1}
+  tal_god:
+    category: "talismans"
+    slot: 24
+    price: 500
+    material: "TOTEM_OF_UNDYING"
+    model: 1005
+    name: "&#ffd700&lТалисман Бога"
+    lore: ["&7&oДар небес", "", "&7Во второй руке:", "&a+4 к урону", "&a+2 к броне", "&a+2 к твёрдости брони", "&a+4 здоровья"]
+    attributes: {"damage": 4, "armor": 2, "toughness": 2, "health": 4}
+  orb_snowman:
+    category: "spheres"
+    slot: 20
+    price: 180
+    material: "PLAYER_HEAD"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTI3Njk1YmVlMmJhYmY5YmFlZjExYWUxOWZlNWY4MTdmYTA4OGNkNTJjNGM0NzNjYzdiNDQxZDVjM2Y1MGZlIn19fQ=="
+    name: "&#cfefff&lСфера Снеговика"
+    lore: ["&7&oСнеговик не тает: огнестойкость", "", "&7Во второй руке:", "&a+3 к броне", "&a+2 к твёрдости брони", "&a+2 здоровья"]
+    attributes: {"armor": 3, "toughness": 2, "health": 2}
+    passive: ["FIRE_RESISTANCE:1"]
+  orb_snegur:
+    category: "spheres"
+    slot: 21
+    price: 210
+    material: "PLAYER_HEAD"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjViMmM3YmQzNTM1Njk2OWZlNzk0Y2YyMWEyOTEwZGJkMzY1Y2QyODNmZWRiNDE3YWViODFlZThlMmM2ZCJ9fX0="
+    name: "&#8fd8ff&lСфера Снегурочки"
+    lore: ["&7&oЛёгкий шаг: прыгучесть", "", "&7Во второй руке:", "&a+20% скорости", "&a+4 здоровья"]
+    attributes: {"speed": 0.2, "health": 4}
+    passive: ["JUMP:1"]
+  orb_moroz:
+    category: "spheres"
+    slot: 22
+    price: 280
+    material: "PLAYER_HEAD"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM5MmUxODU3NGUxMmY2MDFiMzhhOGU2ZjJjZWZmYTY5NTYzYmY2NzczZDQ0ZmQyN2ZjODEwYjM3Y2ZlZTQ3In19fQ=="
+    name: "&#ff5555&lСфера Деда Мороза"
+    lore: ["&7&oПодарок: регенерация", "", "&7Во второй руке:", "&a+2 к урону", "&a+2 к броне", "&a+4 здоровья"]
+    attributes: {"damage": 2, "armor": 2, "health": 4}
+    passive: ["REGENERATION:1"]
+  orb_demon:
+    category: "spheres"
+    slot: 23
+    price: 360
+    material: "PLAYER_HEAD"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWYxODk5OGE1MWEyZjI5MTJmMzlhMjk0MjEyYzdlOWQxOTQ3ODlmZTA1M2ZjZjg1MzgyYTllZjIxOWQ5MyJ9fX0="
+    name: "&#b00020&lСфера Демона"
+    lore: ["&7&oГлаза демона: ночное зрение", "", "&7Во второй руке:", "&a+5 к урону", "&a+15% скорости атаки", "&c−4 здоровья"]
+    attributes: {"damage": 5, "attack_speed": 0.15, "health": -4}
+    passive: ["NIGHT_VISION:1"]
+  orb_god:
+    category: "spheres"
+    slot: 24
+    price: 550
+    material: "PLAYER_HEAD"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDExMzliM2VmMmU0YzQ0YTRjOTgzZjExNGNiZTk0OGQ4YWI1ZDRmODc5YTVjNjY1YmI4MjBlNzM4NmFjMmYifX19"
+    name: "&#ffd700&lСфера Бога"
+    lore: ["&7&oБлагословение: регенерация и огнестойкость", "", "&7Во второй руке:", "&a+4 к урону", "&a+2 к броне", "&a+4 здоровья", "&a+10% скорости"]
+    attributes: {"damage": 4, "armor": 2, "health": 4, "speed": 0.1}
+    passive: ["REGENERATION:1", "FIRE_RESISTANCE:1"]
+  pot_holy:
+    category: "potions"
+    slot: 20
+    price: 50
+    material: "SPLASH_POTION"
+    color: "ffffff"
+    name: "&#ffffff&lСвятая вода"
+    lore: ["&aРегенерация II — 45 сек", "&aМоментальное лечение II", "&aНевидимость — 10 мин", "&aСнимает плохие эффекты"]
+    effects: ["REGENERATION:2:45", "HEAL:2:1", "INVISIBILITY:1:600"]
+    cleanse: true
+  pot_paladin:
+    category: "potions"
+    slot: 21
+    price: 75
+    material: "SPLASH_POTION"
+    color: "ffe066"
+    name: "&#ffe066&lЗелье паладина"
+    lore: ["&aСопротивление I и огнестойкость — 10 мин", "&aПрилив здоровья III — 2 мин", "&aНевидимость — 10 мин"]
+    effects: ["DAMAGE_RESISTANCE:1:600", "FIRE_RESISTANCE:1:600", "HEALTH_BOOST:3:120", "INVISIBILITY:1:600"]
+  pot_assassin:
+    category: "potions"
+    slot: 22
+    price: 65
+    material: "SPLASH_POTION"
+    color: "8a2be2"
+    name: "&#c04bff&lЗелье ассасина"
+    lore: ["&aСила IV и скорость III — 1 мин", "&aСпешка I — 1 мин"]
+    effects: ["INCREASE_DAMAGE:4:60", "SPEED:3:60", "FAST_DIGGING:1:60"]
+  pot_radiation:
+    category: "potions"
+    slot: 23
+    price: 55
+    material: "SPLASH_POTION"
+    color: "55ff00"
+    name: "&#7dff3b&lЗелье радиации"
+    lore: ["&cЯд II, иссушение II, голод III", "&cСвечение — 1 мин"]
+    effects: ["POISON:2:30", "WITHER:2:20", "HUNGER:3:30", "GLOWING:1:60"]
+  pot_sleep:
+    category: "potions"
+    slot: 24
+    price: 45
+    material: "SPLASH_POTION"
+    color: "27306b"
+    name: "&#6c7bff&lСнотворное"
+    lore: ["&cСлабость II, медлительность III", "&cСлепота 10 сек, усталость II"]
+    effects: ["WEAKNESS:2:30", "SLOW:3:20", "BLINDNESS:1:10", "SLOW_DIGGING:2:30"]
+  trapka:
+    category: "items"
+    slot: 19
+    price: 80
+    material: "NETHERITE_SCRAP"
+    name: "&#b87cff&lТрапка"
+    type: "trapka"
+    cooldown: 30
+    lore: ["&7ПКМ: нерушимая клетка на 15 сек"]
+    duration: 15
+    block: "CRYING_OBSIDIAN"
+  plast:
+    category: "items"
+    slot: 20
+    price: 60
+    material: "DRIED_KELP"
+    name: "&#5fbf5f&lПласт"
+    type: "plast"
+    cooldown: 30
+    lore: ["&7ПКМ: стена на 20 сек", "&7Смотри вверх/вниз: плита на 60 сек"]
+    duration: 20
+    duration-flat: 60
+    block: "OBSIDIAN"
+  snowball:
+    category: "items"
+    slot: 21
+    price: 40
+    material: "SNOWBALL"
+    name: "&#9fe8ff&lСнежок заморозки"
+    type: "snowball"
+    cooldown: 20
+    lore: ["&7Брось: замораживает врагов", "&7в радиусе 7 блоков на 5 сек"]
+    radius: 7
+    effects: ["SLOW:5:5", "JUMP:201:5", "SLOW_DIGGING:2:5"]
+  dust:
+    category: "items"
+    slot: 22
+    price: 35
+    material: "SUGAR"
+    name: "&#ffffff&lЯвная пыль"
+    type: "dust"
+    cooldown: 25
+    lore: ["&7ПКМ: раскрывает и подсвечивает", "&7врагов в радиусе 10 блоков"]
+    radius: 10
+    effects: ["GLOWING:1:15"]
+  disorient:
+    category: "items"
+    slot: 23
+    price: 70
+    material: "ENDER_EYE"
+    name: "&#3fd98b&lДезориентация"
+    type: "disorient"
+    cooldown: 45
+    lore: ["&7ПКМ: слепота и тошнота врагам", "&7в радиусе 10 блоков"]
+    radius: 10
+    effects: ["BLINDNESS:1:8", "CONFUSION:1:10", "SLOW:2:8"]
+  aura:
+    category: "items"
+    slot: 24
+    price: 90
+    material: "PHANTOM_MEMBRANE"
+    name: "&#ffd56b&lБожья аура"
+    type: "aura"
+    cooldown: 60
+    lore: ["&7ПКМ: снимает плохие эффекты", "&7и даёт защиту на 10 сек"]
+    effects: ["DAMAGE_RESISTANCE:2:10"]
+  firestorm:
+    category: "items"
+    slot: 25
+    price: 55
+    material: "FIRE_CHARGE"
+    name: "&#ff7a1a&lОгненный смерч"
+    type: "firestorm"
+    cooldown: 40
+    lore: ["&7ПКМ: поджигает врагов", "&7в радиусе 8 блоков на 6 сек"]
+    radius: 8
+    duration: 6
