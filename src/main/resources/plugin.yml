@@ -1,0 +1,17 @@
+name: BrylShop
+version: 1.0.0
+main: ru.brylshop.BrylShop
+api-version: '1.16'
+commands:
+  shop:
+    description: Донат-шоп
+    aliases: [donate, dshop]
+  bryl:
+    description: Брюлики
+    aliases: [bryliki, brul]
+  dgive:
+    description: Выдать донат-предмет
+    permission: brylshop.admin
+permissions:
+  brylshop.admin:
+    default: op
